@@ -1,0 +1,67 @@
+body {
+    background-color: darkgreen;
+    color: white;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 100px;
+}
+
+h2 {
+    font-size: 60px;
+}
+
+h3 {
+    font-size: 50px;
+}
+
+p {
+    color: rgb(47, 126, 47);
+}
+
+#userStuff {
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+#userInput {
+    background-color: darkgreen;
+    color: white;
+    border: white 4px solid;
+    border-radius: 5px;
+    width: 700px;
+    height: 40px;
+    font-size: large;
+}
+
+#submit {
+    background-color: darkgreen;
+    color: white;
+    border: white 4px solid;
+    border-radius: 5px;
+    height: 50px;
+    font-size: large;
+}
+
+#submit:hover {
+    background-color: white;
+    color: darkgreen;
+}
+
+#aiResponse {
+    background-color: darkgreen;
+    border: 5px white solid;
+    margin-top: 100px;
+    width: 850px;
+    height: 800px;
+    display: block;
+    margin: auto;
+}
+
+#response {
+    text-align: left;
+    font-size: 20px;
+    margin-left: 15px;
+}
